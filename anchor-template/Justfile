@@ -12,3 +12,9 @@ lint:
   cargo machete
 test:
   anchor test
+test-local:
+  anchor test --skip-local-validator
+deploy:
+  anchor deploy
+close:
+  solana program close mNy2nGCzCmumHtEXbCENMJuWHLmPxc5z7kXKicejkrR --bypass-warning
